@@ -4,8 +4,8 @@ class Pila {
     private int capacidad;
 
     // Constructor
-    public Pila(int tamaño) {
-        capacidad = tamaño;
+    public Pila(int tamano) {
+        capacidad = tamano;
         elementos = new int[capacidad];
         tope = -1;
     }
@@ -47,12 +47,21 @@ public class PilaManual {
     public static void main(String[] args) {
         Pila pila = new Pila(5);
 
+        pila.push(1);
+        pila.push(2);
+        pila.push(3);
+        pila.push(4);
         pila.push(5);
-        pila.push(10);
-        pila.push(15);
+        pila.push(6);
 
         System.out.println("Elemento en la cima: " + pila.peek());
         System.out.println("Elemento desapilado: " + pila.pop());
+        System.out.println("Elemento desapilado: " + pila.pop());
+        System.out.println("Elemento desapilado: " + pila.pop());
+        System.out.println("Elemento desapilado: " + pila.pop());
+        System.out.println("Elemento desapilado: " + pila.pop());
+        System.out.println("Elemento desapilado: " + pila.pop());
+
         System.out.println("Elemento en la cima ahora: " + pila.peek());
     }
 }
