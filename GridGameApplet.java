@@ -83,11 +83,13 @@ public class GridGameApplet extends Applet implements KeyListener, Runnable {
             case KeyEvent.VK_LEFT:  if (playerY > 0) playerY--; break;
             case KeyEvent.VK_RIGHT: if (playerY < cols - 1) playerY++; break;
 
-            case KeyEvent.VK_U: // Undo movement
+            case KeyEvent.VK_ENTER: // Undo movement
                 if (!undoStack.isEmpty()) {
                     Point prev = undoStack.pop();
                     playerX = prev.x;
                     playerY = prev.y;
+                    board[prev.x][prev.y] = 0; // 0 = NO item
+
                 }
                 break;
         }
