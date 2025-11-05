@@ -1,6 +1,10 @@
 // Clase que representa un nodo de la lista
 class Node {
     int data;       // valor guardado
+//    int semestre;       // valor guardado
+//    String nombre;       // valor guardado
+//    String campus;       // valor guardado
+
     Node next;      // referencia al siguiente nodo
 
     Node(int data) {
@@ -70,15 +74,15 @@ public class LinkedListExample {
     public static void main(String[] args) {
         LinkedList list = new LinkedList();
 
-        list.add(10);
-        list.add(20);
-        list.add(30);
+        list.add(1);
+        list.add(2);
+        list.add(3);
         list.display();
 
-        list.remove(20);
+        list.remove(2);
         list.display();
 
-        list.add(40);
+        list.add(4);
         list.display();
     }
 }
