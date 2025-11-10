@@ -85,6 +85,28 @@ class DoublyLinkedList {
         }
         System.out.println("null");
     }
+
+    // 🔹 Método para ordenar la lista con Bubble Sort
+    public void sort() {
+        if (head == null) return;
+
+        boolean swapped;
+        do {
+            swapped = false;
+            Node current = head;
+
+            while (current != null && current.next != null) {
+                if (current.data > current.next.data) {
+                    // Intercambiar los valores
+                    int temp = current.data;
+                    current.data = current.next.data;
+                    current.next.data = temp;
+                    swapped = true;
+                }
+                current = current.next;
+            }
+        } while (swapped);
+    }
 }
 
 // Programa principal
@@ -92,15 +114,19 @@ public class DoublyLinkedListExample {
     public static void main(String[] args) {
         DoublyLinkedList list = new DoublyLinkedList();
 
-        list.add(10);
-        list.add(20);
-        list.add(30);
+        list.add(100);
+        list.add(9);
+        list.add(12);
+        list.add(1);
+        list.add(19);
+        list.add(90);
+        
         list.displayForward();
 
-        list.remove(20);
-        list.displayForward();
+       // list.remove(20);
+       // list.displayForward();
 
-        list.add(40);
+        list.sort();
         list.displayForward();
 
         list.displayBackward();
